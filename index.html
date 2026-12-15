@@ -414,7 +414,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <div><dt>日程</dt><dd>2027年4月2日（金）〜4月4日（日）（2泊3日）</dd></div>
         <div><dt>会場</dt><dd>ガチゴリシェアハウス（兵庫県神戸市）</dd></div>
         <div><dt>対象</dt><dd>動画編集の経験がない方、独学で挫折した方</dd></div>
-        <div><dt>定員</dt><dd>10名（入金確認の順）</dd></div>
+        <div><dt>定員</dt><dd>10名</dd></div>
         <div><dt>申込</dt><dd>申込フォームから受付中</dd></div>
         <div><dt>宿泊</dt><dd>会場に2泊（講義・実習・宿泊をすべて同じ会場で行います）</dd></div>
         <div><dt>参加費</dt><dd>申込フォームに記載しています（宿泊2泊・講義・個別フィードバック込み）</dd></div>
@@ -499,11 +499,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
   <section id="apply">
     <div class="wrap">
-      <div class="sec-head"><div class="mono">APPLY</div><div><h2>申込方法</h2><p>定員は10名です。申込フォームから受け付け、参加費の入金を確認した順にお席を確保します。</p></div></div>
+      <div class="sec-head"><div class="mono">APPLY</div><div><h2>申込方法</h2><p>定員は10名です。申込フォームから受け付け、面談のうえ参加が決まった方からお席を確保します。</p></div></div>
       <ol class="steps">
         <li class="win"><div class="win-body"><span class="n grad-text">STEP 1</span><p>申込フォームに入力してください。参加費、お支払いの方法、キャンセル規定は、フォームの最初に書いています。</p></div></li>
-        <li class="win"><div class="win-body"><span class="n grad-text">STEP 2</span><p>内容を確認して、運営から振込先をご連絡します。</p></div></li>
-        <li class="win"><div class="win-body"><span class="n grad-text">STEP 3</span><p>参加費を、ご連絡から7日以内に一括でお振り込みください。</p></div></li>
+        <li class="win"><div class="win-body"><span class="n grad-text">STEP 2</span><p>内容を確認して、運営からご連絡し、面談をします。</p></div></li>
+        <li class="win"><div class="win-body"><span class="n grad-text">STEP 3</span><p>参加が決まったら、お支払い方法をご案内します。</p></div></li>
         <li class="win"><div class="win-body"><span class="n grad-text">STEP 4</span><p>入金を確認した時点で参加確定です。参加者のLINEグループと、当日のしおりをお送りします。</p></div></li>
       </ol>
       <div class="hero-cta"><a class="btn js-form" href="#apply">第2回に申し込む <span class="arrow">↗</span></a><span class="small">定員10名</span></div>
@@ -518,7 +518,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
           <h3 style="margin:0 0 8px;font-size:var(--s1)">よくあるご質問</h3>
           <details><summary>動画編集の経験がまったくなくても参加できますか。</summary><p>はい。本講座は、編集の経験がない方を対象に内容を組んでいます。</p></details>
           <details><summary>1人での参加でも大丈夫ですか。</summary><p>はい。ほとんどの方が1人での参加を想定しています。1日目の交流会で、参加者同士が知り合う時間を設けています。</p></details>
-          <details><summary>参加者はどのように決まりますか。</summary><p>定員は10名です。参加費の入金を確認した順にお席を確保し、定員になり次第締め切ります。</p></details>
+          <details><summary>参加者はどのように決まりますか。</summary><p>定員は10名です。申込のあと面談をして、参加が決まった方からお席を確保し、定員になり次第締め切ります。</p></details>
           <details><summary>3日間で、どのくらいできるようになりますか。</summary><p>素材の取り込みから書き出しまで、ショート動画を1本仕上げるところまで進めます。第1回では、参加者全員が1本ずつ作品を作り、最後にみんなで見せ合いました。終わったあとも、完成した動画をLINEで送ってもらい個別に添削します。</p></details>
           <details><summary>編集ソフトは何を使いますか。</summary><p>CapCutのPC版か、Premiere Proのどちらか使いやすい方を使います。あわせて、Claudeで自動編集するためのキットを全員に配布します。</p></details>
           <details><summary>パソコンはどの程度の性能が必要ですか。</summary><p>Windows 10以降（64bit）またはmacOS 11以降、メモリ8GB以上、空き容量30GB以上が目安です。編集ができる最低限の性能があれば参加できます。</p></details>
@@ -555,7 +555,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </div>
 
 <script>
-const FORM_URL = "https://forms.gle/XmohLtQFsMpyEA9j8"; // 第2回の申込フォーム（新規・一括59,800円）
+const FORM_URL = "https://forms.gle/XmohLtQFsMpyEA9j8"; // 第2回の申込フォーム（新規・申込→面談）
 const DM_URL = "https://ig.me/m/rntr._k";
 document.querySelectorAll('.js-form').forEach(a=>{ a.href=FORM_URL||DM_URL; a.target="_blank"; a.rel="noopener"; });
 document.querySelectorAll('.hero-photos [data-src]').forEach(d=>{const img=document.getElementById('ph-'+d.dataset.src);if(img)d.src=img.src;});
