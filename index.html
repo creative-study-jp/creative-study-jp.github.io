@@ -252,6 +252,14 @@ details p{margin:0 0 20px;color:#d8d2e4}
 .group-photo img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .group-photo .win-body{padding-block:16px}
 .after-camp{margin-top:20px}
+.voices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.voices{grid-template-columns:1fr}}
+.voice{display:flex;flex-direction:column}
+.voice .win-body{display:flex;flex-direction:column;gap:14px;flex:1}
+.voice .before{margin:0;font-size:var(--s-1);color:var(--muted)}
+.voice blockquote{margin:0;font-size:var(--s0);line-height:1.9}
+.voice .who{margin-top:auto;font-family:var(--font-mono);font-size:var(--s-1);color:var(--muted);letter-spacing:.06em}
+.voice .who b{color:var(--fg);font-weight:600;margin-right:10px}
 
 /* final cta */
 .final{padding-block:clamp(72px,12vw,150px)}
@@ -272,7 +280,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap">
     <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>YOUTH CREATORS CAMP</a>
     <nav class="links" aria-label="ページ内">
-      <a href="#report">REPORT</a><a href="#hosts">HOSTS</a><a href="#tour">TOUR</a><a href="#about">ABOUT</a><a href="#program">PROGRAM</a><a href="#apply">APPLY</a>
+      <a href="#report">REPORT</a><a href="#voices">VOICES</a><a href="#hosts">HOSTS</a><a href="#tour">TOUR</a><a href="#about">ABOUT</a><a href="#program">PROGRAM</a><a href="#apply">APPLY</a>
     </nav>
     <a class="btn sm js-form" href="#apply">申し込む <span class="arrow">↗</span></a>
   </div>
@@ -368,6 +376,34 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     </div>
   </section>
 
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head"><div class="mono">VOICES</div><div><h2>第1回の参加者の声</h2><p>終わったあとに、参加者の皆さんにアンケートをお願いしました。3日間の満足度は、5段階で平均4.8でした（回答5名）。</p></div></div>
+      <div class="voices">
+        <article class="win voice"><div class="win-bar"><i></i><i></i><i></i><span>voice_01.txt</span></div><div class="win-body">
+          <p class="before">参加する前は：自分に高度な動画編集ができるのか、年齢的になじめるか不安でした。</p>
+          <blockquote>以前経験していた動画編集とは100倍出来が違って、基礎をしっかり押さえて作ることでこんなにも見栄えのある動画になるのかと驚きました。何かに本気で取り組んでいる人は、年齢に関係なくかっこいいと改めて感じました。</blockquote>
+          <div class="who"><b>A.I さん</b>社会人</div>
+        </div></article>
+        <article class="win voice"><div class="win-bar"><i></i><i></i><i></i><span>voice_02.txt</span></div><div class="win-body">
+          <p class="before">参加する前は：コミュニティになじめるか、会った人と仲良く話せるか不安でした。</p>
+          <blockquote>同じように何かに挑戦する仲間に出会えたこと。一人じゃ限界がある。「あの子も頑張ってる」って思える仲間が増えたことが一番大きかった。</blockquote>
+          <div class="who"><b>K.M さん</b>大学3年</div>
+        </div></article>
+        <article class="win voice"><div class="win-bar"><i></i><i></i><i></i><span>voice_03.txt</span></div><div class="win-body">
+          <p class="before">参加する前は：AIの使い方がわからなくて、動画編集に苦手意識がありました。</p>
+          <blockquote>AIの使い方や台本の作り方を教えてもらって、編集の手間がここまで省けて効率化できることを知りました。わからないところを同世代同士で教え合う時間も、濃い時間でした。</blockquote>
+          <div class="who"><b>A.I さん</b>大学2年</div>
+        </div></article>
+        <article class="win voice"><div class="win-bar"><i></i><i></i><i></i><span>voice_04.txt</span></div><div class="win-body">
+          <p class="before">参加する前は：日常に刺激が少なく、生きがいを探していました。</p>
+          <blockquote>1人で努力することも大事ですが、面識のなかった素敵な同世代と刺激を与え合うことで、新しい価値観を得られる。実際のコンテンツ投稿者から直接レクチャーを受けられたのもよかったです。</blockquote>
+          <div class="who"><b>R.M さん</b>大学2年</div>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
   <section id="hosts">
     <div class="wrap">
       <div class="sec-head"><div class="mono">HOSTS</div><div><h2>主催・講師紹介</h2><p>本CAMPは、現在SNS運用・動画編集を仕事にしている2名が主催し、講師を務めます。3日間、参加者の皆さまと同じ会場に滞在し、いつでも質問を受け付けます。</p></div></div>
@@ -418,7 +454,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <div><dt>定員</dt><dd>10名</dd></div>
         <div><dt>申込</dt><dd>申込フォームから受付中</dd></div>
         <div><dt>宿泊</dt><dd>会場に2泊（講義・実習・宿泊をすべて同じ会場で行います）</dd></div>
-        <div><dt>参加費</dt><dd>申込フォームに記載しています（宿泊2泊・講義・個別フィードバック込み）</dd></div>
+        <div><dt>参加費</dt><dd>申込フォームに記載しています（講義・個別フィードバック・配布物込み）。宿泊費はかかりません。</dd></div>
         <div><dt>編集ソフト</dt><dd>CapCut（PC版）またはPremiere Pro。AI自動編集キットを配布</dd></div>
         <div><dt>主催・講師</dt><dd>清原 涼太郎、高橋 安以太郎</dd></div>
       </dl>
